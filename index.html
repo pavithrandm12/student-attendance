@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Attendance System</title>
+    <!-- Google Fonts: Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="app-container">
+        <header>
+            <h1>Student Attendance System</h1>
+            <p>Manage and track student attendance with ease</p>
+        </header>
+
+        <main>
+            <!-- SECTION 1: Mark Attendance -->
+            <section class="card" id="mark-attendance-section">
+                <div class="card-header">
+                    <h2>📝 Mark Daily Attendance</h2>
+                    <p>Select the status for each student below for today's session.</p>
+                </div>
+                
+                <form id="attendance-form">
+                    <div class="table-container">
+                        <table id="marking-table">
+                            <thead>
+                                <tr>
+                                    <th>ID</th>
+                                    <th>Student Name</th>
+                                    <th>Status</th>
+                                </tr>
+                            </thead>
+                            <tbody id="student-list-body">
+                                <!-- Student rows will be injected here by JS -->
+                            </tbody>
+                        </table>
+                    </div>
+                    <div class="actions">
+                        <button type="button" id="submit-btn" onclick="submitSession()">Save Attendance Session</button>
+                    </div>
+                </form>
+            </section>
+
+            <!-- SECTION 2: Attendance Report -->
+            <section class="card" id="report-section">
+                <div class="card-header">
+                    <h2>📊 Attendance Report</h2>
+                    <p>Real-time statistics for all students.</p>
+                </div>
+
+                <div class="table-container">
+                    <table id="report-table">
+                        <thead>
+                            <tr>
+                                <th>ID</th>
+                                <th>Name</th>
+                                <th>Total Classes</th>
+                                <th>Present</th>
+                                <th>Absent</th>
+                                <th>% Percentage</th>
+                                <th>Status</th>
+                            </tr>
+                        </thead>
+                        <tbody id="report-body">
+                            <!-- Report rows will be injected here by JS -->
+                        </tbody>
+                    </table>
+                </div>
+            </section>
+        </main>
+
+        <footer>
+            <p>Student Attendance System Project &copy; 2024</p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
